@@ -1,0 +1,41 @@
+body{
+    background-color: #003;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+form{
+    background-color: #0000889f;
+    padding: 10px;
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+form input{
+    background-color: rgba(0, 0, 170, 0.555);
+    border: none;
+    outline: none;
+    color: wheat;
+    padding: 5px 10px;
+    flex-basis: 200px;
+    flex-grow: 1;
+}
+form button{
+    background-color: #14a;
+    color: wheat;
+    border: none;
+    cursor: pointer;
+    padding: 5px 10px;
+    flex-basis: 30px;
+    flex-grow: 1;
+    text-transform: capitalize;
+}
+form button:hover{
+    background-color: aqua;
+    color: black;
+    flex-basis: 300px;
+    transition: 1s;
+    flex-grow: 1;
+}
